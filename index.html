@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité – Lambda Notes</title>
+<meta name="description" content="Lambda Notes ne collecte, n'envoie et ne vend aucune donnée. Politique de confidentialité de l'application Android, par Kleido Labs.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root { --fond: #fbfbf9; --texte: #23262b; --doux: #5d636d; --trait: #dfe1dc; --accent: #1f5fbf; --bloc: #eef2f8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fond: #16181c; --texte: #e4e6ea; --doux: #a3a9b4; --trait: #30343b; --accent: #8db8f5; --bloc: #1f252f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fond); color: var(--texte); font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { padding: 3rem 0 .5rem; }
+  h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.2; margin: 0 0 .75rem; text-wrap: balance; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.5rem 0 .6rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); text-underline-offset: .15em; overflow-wrap: anywhere; }
+  code { font-family: ui-monospace, "Roboto Mono", Menlo, monospace; font-size: .9em; overflow-wrap: anywhere; }
+  .doux, footer { color: var(--doux); font-size: .95rem; }
+  .bref { background: var(--bloc); border-radius: 12px; padding: 1.25rem 1.4rem; margin: 1.75rem 0; }
+  .bref h2 { margin-top: 0; }
+  .bref p { margin: 0; }
+  footer { border-top: 1px solid var(--trait); margin-top: 3rem; padding-top: 1.25rem; padding-bottom: 3rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Politique de confidentialité de Lambda Notes</h1>
+    <p class="doux">Dernière mise à jour : <time datetime="2026-12-23">23 décembre 2026</time></p>
+    <p>Cette politique concerne l'application Android <strong>Lambda Notes</strong> (<code>fr.remy.bureau</code>), publiée par <strong>Kleido Labs</strong>.</p>
+  </header>
+
+  <section class="bref">
+    <h2>En bref</h2>
+    <p><strong>Lambda Notes ne collecte, n'envoie et ne vend aucune donnée.</strong> L'application n'a pas la permission d'accéder à Internet. Elle n'a ni compte, ni publicité, ni outil de mesure d'audience. Vos fichiers restent sur votre appareil.</p>
+  </section>
+
+  <section>
+    <h2>Accès à vos fichiers</h2>
+    <p>L'application demande l'autorisation <strong>« Accès à tous les fichiers »</strong> (<code>MANAGE_EXTERNAL_STORAGE</code>). Elle s'en sert pour :</p>
+    <ul>
+      <li>chercher sur l'appareil les dossiers qui sont des coffres Obsidian, afin de vous les proposer ;</li>
+      <li>lire, créer, modifier, déplacer et supprimer, à votre demande, les fichiers du dossier que vous avez choisi (notes, PDF, images) ;</li>
+      <li>enregistrer dans ce dossier ce que vous faites dans l'application : annotations, originaux des PDF annotés et dispositions de fenêtres (sous-dossier <code>.bureau</code>), ainsi que les fichiers mis à la corbeille (sous-dossier <code>.trash</code>).</li>
+    </ul>
+    <p>Vous pouvez retirer cette autorisation à tout moment dans les réglages d'Android. L'application ne peut alors plus ouvrir vos fichiers.</p>
+  </section>
+
+  <section>
+    <h2>Données gardées par l'application</h2>
+    <p>Ces données restent dans l'espace privé de l'application, sur votre appareil :</p>
+    <ul>
+      <li>vos réglages (apparence, stylos, dossier choisi, position du bureau) ;</li>
+      <li>l'historique de la calculatrice (100 lignes au plus) ;</li>
+      <li>le texte de vos PDF, pour accélérer la recherche ;</li>
+      <li>une copie du dernier PDF partagé, remplacée au partage suivant ;</li>
+      <li>en cas de plantage, un rapport technique, affiché à l'ouverture suivante. Il n'est jamais envoyé : vous seul pouvez le copier.</li>
+    </ul>
+    <p>L'application désactive la sauvegarde automatique d'Android pour ces données.</p>
+  </section>
+
+  <section>
+    <h2>Partage et autres applications</h2>
+    <p>Un contenu ne sort de l'application que si vous le décidez :</p>
+    <ul>
+      <li><strong>partager un PDF</strong> en transmet une copie à l'application que vous choisissez ;</li>
+      <li><strong>copier</strong> un résultat ou un rapport le place dans le presse-papiers d'Android ;</li>
+      <li><strong>ouvrir un lien</strong> depuis une note l'envoie à votre navigateur, à votre messagerie ou à une autre application.</li>
+    </ul>
+    <p>Si vous synchronisez votre dossier avec un autre outil (FolderSync, un service de cloud…), c'est cet outil qui transfère vos fichiers, dont ceux des sous-dossiers <code>.bureau</code> et <code>.trash</code>. Dans tous ces cas, la politique de confidentialité du service ou de l'application concernée s'applique.</p>
+    <p>Android et la boutique d'où vient l'application peuvent recueillir leurs propres statistiques d'installation ou de plantage, selon les réglages de votre appareil. Lambda Notes n'y ajoute rien.</p>
+  </section>
+
+  <section>
+    <h2>Supprimer vos données</h2>
+    <ul>
+      <li><strong>Données de l'application :</strong> désinstallez-la, ou effacez ses données dans les réglages d'Android.</li>
+      <li><strong>Vos fichiers :</strong> ils vous appartiennent et restent dans votre dossier après la désinstallation. Vous pouvez les supprimer vous-même, y compris les sous-dossiers <code>.bureau</code> et <code>.trash</code>.</li>
+    </ul>
+    <p>Kleido Labs ne reçoit aucune donnée de l'application : il n'y a donc rien à consulter, à corriger ou à effacer de son côté, en dehors des messages que vous lui écrivez.</p>
+  </section>
+
+  <section>
+    <h2>Enfants</h2>
+    <p>L'application ne collecte aucune donnée, quel que soit l'âge de la personne qui l'utilise.</p>
+  </section>
+
+  <section>
+    <h2>Modifications</h2>
+    <p>Toute modification de cette politique est publiée sur cette page, avec une nouvelle date. L'<a href="https://github.com/AP-Remy/lambda-notes-confidentialite/commits/main">historique</a> montre les versions précédentes.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Pour toute question : <a href="mailto:kleidolabs.contact@gmail.com">kleidolabs.contact@gmail.com</a>.</p>
+    <p>Si vous écrivez, votre adresse et votre message servent uniquement à vous répondre. Vous pouvez demander leur suppression à la même adresse.</p>
+  </section>
+</main>
+<footer>
+  <p>© 2026 Kleido Labs. Cette page n'utilise ni cookie ni script. Elle est hébergée par GitHub, qui peut enregistrer l'adresse IP de ses visiteurs.</p>
+</footer>
+</body>
+</html>
